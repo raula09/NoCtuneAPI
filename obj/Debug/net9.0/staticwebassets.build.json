@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "fxPV4Eza21wCxYK6iKTwva/3xMh8qmKWNE8VIQ7R2xw=",
+  "Source": "NoctuneAuthApi",
+  "BasePath": "_content/NoctuneAuthApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
